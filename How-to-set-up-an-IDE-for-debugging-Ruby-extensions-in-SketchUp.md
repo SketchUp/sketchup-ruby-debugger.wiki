@@ -27,7 +27,7 @@ As with any software installation, please follow these instructions at your own 
 - Click Close and click Yes on the Save Changes dialog.
 - Now SketchUp will show up as a Debug option on the Debug toolbar (see below) and under Run/Debug History. You can launch remote debugging by clicking this menu item.
 
-<TODO: insert Aptana3.png>
+TODO: insert Aptana3.png
 
 ### Install and configure NetBeans
 - Download Java JDK version 7 or later if you don’t already have it installed. Go to http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and download the latest Java SE Development Kit for Windows (the x64 version if your OS is 64-bit).

@@ -1,3 +1,7 @@
+**Note:** More up to date instructions can be found at: https://github.com/SketchUp/sketchup-ruby-api-tutorials/wiki
+
+---
+
 As with any software installation, please follow these instructions at your own risk. They are simply our setup experiences documented and they may or may not work for your specific setup.
 
 ### Install and configure Aptana RadRails
